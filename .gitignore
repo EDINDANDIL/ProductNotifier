@@ -1,0 +1,91 @@
+### Maven ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Maven wrapper (without binary jar)
+.mvn/wrapper/maven-wrapper.jar
+
+### Eclipse ###
+.project
+.classpath
+.settings/
+.factorypath
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.idea_modules/
+
+### NetBeans ###
+nb-dist/
+nbactions.xml
+nb-configuration.xml
+
+### VS Code ###
+.vscode/
+
+### OS generated files ###
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+### Logs ###
+logs/
+*.log
+
+### Package Files ###
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+### Other ###
+.attach_pid*
+*.orig
+*.temp
+*.tmp
+*/out/
+*/build/
+
+### Recursive patterns ###
+# Эти паттерны будут работать рекурсивно во всех вложенных директориях
+**/target/
+**/pom.xml.tag
+**/pom.xml.releaseBackup
+**/pom.xml.versionsBackup
+**/pom.xml.next
+**/release.properties
+**/dependency-reduced-pom.xml
+**/buildNumber.properties
+**/.mvn/timing.properties
+**/.mvn/wrapper/maven-wrapper.jar
+**/.project
+**/.classpath
+**/.settings/
+**/.factorypath
+**/.idea/
+**/*.iml
+**/*.ipr
+**/.vscode/
+**/logs/
+**/nb-dist/
+**/nbactions.xml
+**/nb-configuration.xml
+**/.attach_pid*
